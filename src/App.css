@@ -1,0 +1,45 @@
+:root{ --bg:#f7f8fb; --paper:#fff; --text:#111827; --muted:#6b7280; --accent:#4f46e5; --border:#e5e7eb; }
+
+*{ box-sizing:border-box } html,body,#root{ height:100% }
+
+body{ margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; color:var(--text); background:var(--bg); }
+
+.container{ max-width: 980px; margin: 0 auto; padding: 24px; }
+
+
+nav{ position:sticky; top:0; z-index:10; background:#ffffffcc; backdrop-filter: blur(8px); border-bottom:1px solid var(--border); }
+
+.nav-inner{ max-width:1000px; margin:0 auto; padding:10px 20px; display:flex; gap:12px; flex-wrap:wrap; }
+
+.tab{ padding:8px 12px; border-radius:12px; color:var(--text); text-decoration:none; border:1px solid transparent; }
+
+.tab:hover{ background:#f3f4f6 } .tab.active{ background:#eef2ff; border-color:#c7d2fe; color:#1f2937; }
+
+
+.card{ background:var(--paper); border:1px solid var(--border); border-radius:16px; padding:20px; box-shadow:0 10px 25px rgba(0,0,0,.06); }
+
+h1,h2{ margin:8px 0 12px } .muted{ color:var(--muted) }
+
+.list{ margin:10px 0 0; padding-left:1rem } .list li{ margin:8px 0 }
+
+.list a{ color:var(--accent); text-decoration:none; font-weight:600 } .list a:hover{ text-decoration:underline }
+
+
+.form-grid{ display:grid; grid-template-columns:1fr 2fr; gap:10px 16px; align-items:center; }
+
+label{ color:var(--muted) }
+
+input, select, button{ padding:10px 12px; border-radius:12px; border:1px solid var(--border); background:#fafafa; color:var(--text); outline:none; }
+
+input:focus, select:focus{ border-color:#c7d2fe; background:#fff }
+
+button{ grid-column:1 / -1; cursor:pointer; font-weight:700; background:linear-gradient(90deg,#4f46e5,#06b6d4); color:#fff; border:none; transition: transform .04s, filter .2s; }
+
+button:hover{ filter:brightness(1.05) } button:active{ transform: translateY(1px) scale(.99) }
+
+
+.result{ margin-top:14px; font-weight:700; color:#0ea5e9 }
+
+.footer{ margin-top:36px; color:var(--muted); font-size:.92rem }
+
+@media (max-width: 640px){ .form-grid{ grid-template-columns:1fr } }
